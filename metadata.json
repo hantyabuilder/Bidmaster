@@ -1,0 +1,6 @@
+{
+  "name": "BidMaster Multi-Agent Tender & Proposal Studio",
+  "description": "Studio penyusunan proposal B2B dan pembedahan dokumen RFP/TOR berbasis 4 agen AI spesialis untuk ekstraksi syarat, estimasi RAB & WBS, draf proposal teknis, serta audit kepatuhan tender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
